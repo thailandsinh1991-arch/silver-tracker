@@ -4,7 +4,8 @@ on:
   schedule:
     # Mỗi lượt chạy liền ~5,5 giờ, kiểm tra giá mỗi phút, rồi TỰ khởi động lượt kế tiếp (không chờ lịch GitHub).
     # Lịch dưới đây chỉ là dự phòng/khởi động buổi sáng; nếu đang có lượt chạy thì lượt mới chỉ xếp hàng.
-    - cron: "7,37 0-15 * * *"
+    # Cron của GitHub đôi khi bị bỏ sót (có ngày không chạy lượt nào), nên lặp mỗi 15 phút để có nhiều lượt dự phòng.
+    - cron: "*/15 0-15 * * *"
   workflow_dispatch:
     inputs:
       test_notify:
