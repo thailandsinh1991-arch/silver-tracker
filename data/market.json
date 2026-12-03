@@ -1,11 +1,6 @@
 {
- "fetchedAt": "2026-12-02T15:50:06Z",
+ "fetchedAt": "2026-12-03T01:56:17Z",
  "history": [
-  {
-   "at": "2026-11-26T09:37:00+07:00",
-   "buy": 1455000,
-   "sell": 1500000
-  },
   {
    "at": "2026-11-26T09:39:00+07:00",
    "buy": 1458000,
@@ -1200,61 +1195,62 @@
    "at": "2026-12-02T18:24:00+07:00",
    "buy": 1550000,
    "sell": 1598000
+  },
+  {
+   "at": "2026-12-03T08:56:00+07:00",
+   "buy": 1599000,
+   "sell": 1648000
   }
  ],
  "items": [
   {
    "type": "BẠC MIẾNG PHÚ QUÝ 999 1 LƯỢNG",
    "unit": "VNĐ/LƯỢNG",
-   "buy": 1550000,
-   "sell": 1598000
+   "buy": 1599000,
+   "sell": 1648000
   },
   {
    "type": "BẠC THỎI PHÚ QUÝ 999 10 LƯỢNG, 5 LƯỢNG",
    "unit": "VNĐ/LƯỢNG",
-   "buy": 1550000,
-   "sell": 1598000
+   "buy": 1599000,
+   "sell": 1648000
   },
   {
    "type": "ĐỒNG BẠC MỸ NGHỆ PHÚ QUÝ 999",
    "unit": "VNĐ/LƯỢNG",
-   "buy": 1550000,
-   "sell": 1824000
+   "buy": 1599000,
+   "sell": 1881000
   },
   {
    "type": "BẠC THỎI PHÚ QUÝ 999 1KILO",
    "unit": "VNĐ/KG",
-   "buy": 41333230,
-   "sell": 42613227
+   "buy": 42639893,
+   "sell": 43946557
   },
   {
    "type": "BẠC 999 (MIẾNG - THANH - THỎI)",
    "unit": "VNĐ/LƯỢNG",
-   "buy": 1323000,
+   "buy": 1372220,
    "sell": null
   }
  ],
- "itemsAsOf": "2026-12-02T18:24:00+07:00",
- "priceAsOf": "2026-12-02T18:24:00+07:00",
+ "itemsAsOf": "2026-12-03T08:56:00+07:00",
+ "priceAsOf": "2026-12-03T08:56:00+07:00",
  "source": "phuquy",
  "target": {
   "name": "BẠC MIẾNG PHÚ QUÝ 999 1 LƯỢNG",
-  "buy": 1550000,
-  "sell": 1598000
+  "buy": 1599000,
+  "sell": 1648000
  },
  "world": {
-  "usdPerOz": 44.11,
+  "usdPerOz": 45.16,
   "changePct": 42.5,
-  "asOf": "2026-12-02T10:49:00-05:00",
+  "asOf": "2026-12-02T20:56:00-05:00",
   "source": "Kitco (giá bid)",
-  "vndPerKg": 37400508,
-  "note": "Quy đổi theo tỷ giá Phú Quý dùng cho giá tham chiếu (≈26.370 ₫/USD), trước thuế và phí nhập khẩu"
+  "vndPerKg": 38329205,
+  "note": "Quy đổi theo tỷ giá Phú Quý dùng cho giá tham chiếu (≈26.400 ₫/USD), trước thuế và phí nhập khẩu"
  },
  "worldHistory": [
-  {
-   "at": "2026-11-30T10:04:00-05:00",
-   "usd": 42.77
-  },
   {
    "at": "2026-11-30T10:05:00-05:00",
    "usd": 42.89
@@ -2210,6 +2206,10 @@
   {
    "at": "2026-12-02T10:49:00-05:00",
    "usd": 44.11
+  },
+  {
+   "at": "2026-12-02T20:56:00-05:00",
+   "usd": 45.16
   }
  ],
  "errors": []
