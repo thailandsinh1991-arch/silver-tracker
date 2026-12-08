@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-08T02:05:02Z",
+ "fetchedAt": "2026-12-08T02:05:35Z",
  "history": [
   {
    "at": "2026-12-04T13:12:00+07:00",
@@ -1247,7 +1247,7 @@
   "changePct": 42.5,
   "asOf": "2026-12-07T21:04:00-05:00",
   "source": "Kitco (giá bid)",
-  "vndPerKg": 38482102,
+  "vndPerKg": 38477904,
   "note": "Quy đổi theo tỷ giá Phú Quý dùng cho giá tham chiếu (≈26.230 ₫/USD), trước thuế và phí nhập khẩu"
  },
  "worldHistory": [
