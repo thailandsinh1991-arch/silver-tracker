@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T01:31:38Z",
+ "fetchedAt": "2026-12-23T01:32:07Z",
  "history": [
   {
    "at": "2026-12-18T09:50:00+07:00",
@@ -1243,18 +1243,14 @@
   "sell": 1557000
  },
  "world": {
-  "usdPerOz": 41.33,
-  "changePct": -0.3,
+  "usdPerOz": 41.3,
+  "changePct": -0.38,
   "asOf": "2026-12-22T20:31:00-05:00",
   "source": "Kitco (giá bid)",
-  "vndPerKg": 34916399,
+  "vndPerKg": 34891055,
   "note": "Quy đổi theo tỷ giá Phú Quý dùng cho giá tham chiếu (≈26.280 ₫/USD), trước thuế và phí nhập khẩu"
  },
  "worldHistory": [
-  {
-   "at": "2026-12-22T16:00:00-05:00",
-   "usd": 41.33
-  },
   {
    "at": "2026-12-22T16:01:00-05:00",
    "usd": 41.34
@@ -2210,6 +2206,10 @@
   {
    "at": "2026-12-22T20:31:00-05:00",
    "usd": 41.33
+  },
+  {
+   "at": "2026-12-22T20:31:00-05:00",
+   "usd": 41.3
   }
  ],
  "errors": []
