@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T15:49:56Z",
+ "fetchedAt": "2026-12-29T15:54:04Z",
  "history": [
   {
    "at": "2026-12-24T11:15:00+07:00",
@@ -1243,18 +1243,14 @@
   "sell": 1576000
  },
  "world": {
-  "usdPerOz": 41.75,
+  "usdPerOz": 41.71,
   "changePct": null,
   "asOf": "2026-12-29T18:25:00+07:00",
   "source": "Bảng giá Phú Quý",
-  "vndPerKg": 35097616,
+  "vndPerKg": 35065668,
   "note": "Trước thuế và phí nhập khẩu"
  },
  "worldHistory": [
-  {
-   "at": "2026-12-29T17:36:00+07:00",
-   "usd": 42.38
-  },
   {
    "at": "2026-12-29T17:39:00+07:00",
    "usd": 42.37
@@ -2210,9 +2206,13 @@
   {
    "at": "2026-12-29T18:25:00+07:00",
    "usd": 41.75
+  },
+  {
+   "at": "2026-12-29T18:25:00+07:00",
+   "usd": 41.71
   }
  ],
  "errors": [
-  "kitco: không đọc được giá (bid=41.64, giờ=None)"
+  "kitco: không đọc được giá (bid=41.59, giờ=None)"
  ]
 }
