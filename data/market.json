@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T12:45:17Z",
+ "fetchedAt": "2026-12-31T12:45:47Z",
  "history": [
   {
    "at": "2026-12-29T14:06:00+07:00",
@@ -2213,6 +2213,6 @@
   }
  ],
  "errors": [
-  "kitco: không đọc được giá (bid=41.88, giờ=None)"
+  "kitco: không đọc được giá (bid=41.82, giờ=None)"
  ]
 }
